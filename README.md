@@ -1,6 +1,7 @@
 # Auditoría de rendimiento y seguridad – AVISENS
 
-Autor: Carlos Andrés Cordoba Luna
+Autor: Carlos Andrés Cordoba Luna - Camilo Andres Luna - Cristian Andres Lubo
+
 
 Programa ADSO · SENA Cauca (CTPI) · Ficha 3229446 · Diciembre de 2026
 
